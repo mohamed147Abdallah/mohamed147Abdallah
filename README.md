@@ -20,7 +20,6 @@ Laravel developer building business software for small and medium companies.
   <a href="#"><img height="180" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamed147Abdallah&theme=github_dark" /></a>
 </p>
 <p>
-  <a href="#"><img height="180" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed147Abdallah&theme=github_dark" /></a>
   <a href="#"><img height="180" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mohamed147Abdallah&theme=github_dark" /></a>
 </p>
 <a href="#"><img alt="Streak" src="https://streak-stats.demolab.com?user=mohamed147Abdallah&theme=github-dark-blue&hide_border=true" /></a>
