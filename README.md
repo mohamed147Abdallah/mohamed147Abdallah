@@ -16,10 +16,14 @@ Laravel developer building business software for small and medium companies.
 
 ### GitHub Stats
 <p>
-  <img height="170" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=mohamed147Abdallah&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed147Abdallah&layout=compact&theme=github_dark&hide_border=true" />
+  <img height="180" alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohamed147Abdallah&theme=github_dark" />
+  <img height="180" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamed147Abdallah&theme=github_dark" />
+</p>
+<p>
+  <img height="180" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed147Abdallah&theme=github_dark" />
+  <img height="180" alt="Productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mohamed147Abdallah&theme=github_dark" />
 </p>
 <img alt="Streak" src="https://streak-stats.demolab.com?user=mohamed147Abdallah&theme=github-dark-blue&hide_border=true" />
 
 ### Activity
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed147Abdallah&theme=github-compact&hide_border=true&bg_color=0d1117" />
+<img alt="Profile details and contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamed147Abdallah&theme=github_dark" />
